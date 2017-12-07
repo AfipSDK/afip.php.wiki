@@ -185,9 +185,22 @@ Para mas información acerca de este método ver el item 4.10 de la [especificac
 
 ### Otros métodos disponibles
 1. [Transformar formato de fecha que utiliza AFIP (yyyymmdd) a yyyy-mm-dd](#transformar-formato-de-fecha-que-utiliza-afip-yyyymmdd-a-yyyy-mm-dd)
+2. [Obtener estado del servidor](#obtener-estado-del-servidor)
 
 #### Transformar formato de fecha que utiliza AFIP (yyyymmdd) a yyyy-mm-dd
 Para esto utilizaremos el método `FormatDate` pasándole la fecha como parámetro
 ````php
 $date = $afip->ElectronicBilling->FormatDate('19970508'); //Nos devuelve 1997-05-08
+````
+
+#### Obtener estado del servidor
+Para esto utilizaremos el método `GetServerStatus`
+````php
+$server_status = $afip->ElectronicBilling->GetServerStatus();
+
+echo 'Este es el estado del servidor:';
+echo '<pre>';
+print_r($server_status);
+echo '</pre>';
+
 ````
