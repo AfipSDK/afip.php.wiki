@@ -1,4 +1,4 @@
-En la versión 0.5 se hicieron cambios importantes en el codigo para facilitar la integración de otros Web Services, por esto los que estuvieran utilizando la versión 0.1 para la Facturación Electrónica deberán hacer algunos pequeños cambios al migrar a la versión 0.5
+En la versión 0.5 se hicieron cambios importantes en el código para facilitar la integración de otros Web Services, por esto los que estuvieran utilizando la versión 0.1 para la Facturación Electrónica deberán hacer algunos pequeños cambios al migrar a la versión 0.5
 
 **Cambiar el nombre de los archivos**
 ````
