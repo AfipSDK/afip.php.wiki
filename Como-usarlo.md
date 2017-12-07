@@ -13,4 +13,4 @@ Luego creamos una instancia de la clase Afip pasandole un Array como parámetro.
 ````php
 $afip = new Afip(array('CUIT' => 20111111112));
 ````
-Una vez realizado esto podemos comenzar a usar el SDK
+Una vez realizado esto podemos comenzar a usar el SDK con los Web Services disponibles
