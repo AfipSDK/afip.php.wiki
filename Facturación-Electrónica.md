@@ -2,6 +2,11 @@
 
 Antes de comenzar a utilizar este Web Service recuerda leer el proceso de [Instalación](https://github.com/ivanalemunioz/afip-php/wiki/Instalaci%C3%B3n) y [Como usar el SDK](https://github.com/ivanalemunioz/afip-php/wiki/Como-usarlo) 
 
+En la versión 0.5 se hicieron cambios importantes en el código para facilitar la integración de otros Web Services, por esto los que estuvieran utilizando la versión 0.1 para la Facturación Electrónica deberán hacer algunos pequeños cambios al migrar a la versión 0.5 
+
+[Migrar de v0.1 a v0.5](https://github.com/ivanalemunioz/afip-php/wiki/Migrar-de-v0.1-a-v0.5)
+
+
 ***
 ## Acceso a los métodos de Facturación Electrónica
 
@@ -12,7 +17,7 @@ La especificación de este Web Service se encuentra disponible en http://www.afi
 
 > Nota: Aquí hablaremos de comprobante indistintamente si es una factura, nota de crédito, etc 
 
-### Métodos disponibles para Facturación Electrónica (wsfe)
+### Métodos disponibles
 1. [Obtener número del último comprobante creado *(FECompUltimoAutorizado)*](#obtener-número-del-último-comprobante-creado)
 2. [Crear y asignar CAE a un comprobante *(FECAESolicitar)*](#crear-y-asignar-cae-a-un-comprobante)
 3. [Crear y asignar CAE a siguiente comprobante *(FECompUltimoAutorizado + FECAESolicitar)*](#crear-y-asignar-cae-a-siguiente-comprobante)
@@ -125,7 +130,7 @@ else{
 
 Para mas información acerca de este método ver el item 4.19 de la [especificación del Web service](http://www.afip.gob.ar/fe/documentos/manual_desarrollador_COMPG_v2_10.pdf)
 
-### Métodos para obtener los tipos de datos disponibles en WSFE
+### Métodos para obtener los tipos de datos disponibles
 1. [Obtener tipos de comprobantes disponibles *(FEParamGetTiposCbte)*](#obtener-tipos-de-comprobantes-disponibles)
 2. [Obtener tipos de conceptos disponibles *(FEParamGetTiposConcepto)*](#obtener-tipos-de-conceptos-disponibles)
 3. [Obtener tipos de documentos disponibles *(FEParamGetTiposDoc)*](#obtener-tipos-de-documentos-disponibles)
@@ -178,7 +183,7 @@ $tax_types = $afip->ElectronicBilling->GetTaxTypes();
 
 Para mas información acerca de este método ver el item 4.10 de la [especificación del Web service](http://www.afip.gob.ar/fe/documentos/manual_desarrollador_COMPG_v2_10.pdf)
 
-### Otros métodos disponibles en el SDK
+### Otros métodos disponibles
 1. [Transformar formato de fecha que utiliza AFIP (yyyymmdd) a yyyy-mm-dd](#transformar-formato-de-fecha-que-utiliza-afip-yyyymmdd-a-yyyy-mm-dd)
 
 #### Transformar formato de fecha que utiliza AFIP (yyyymmdd) a yyyy-mm-dd
