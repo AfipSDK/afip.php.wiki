@@ -1,9 +1,7 @@
-# AFIP SDK
-SDK Para los Web Services de AFIP (Argentina)
+El SDK fue programado con la intención de facilitar el acceso a los web services de la AFIP.
 
-## Acerca de
-El SDK fue programado con la intención de facilitar el acceso a los Web services de la AFIP.
-**Esta primera versión del SDK solo cubre algunos items de la especificación del Web Service de Facturacion Electronica (wsfe1)** pero en el futuro se irán agregando los que restan, hasta tener el SDK completo.
+**Esta versión del SDK (0.5) esta destinada a facilitar la integración de otros web services**, ademas de agregar los web services de consulta al padrón de AFIP alcance 4, 5 y 10.
+
 Es un software libre en el que cualquier programador puede contribuir.
 
 *Este software y sus desarrolladores no tienen ninguna relación con la AFIP.* 
