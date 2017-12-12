@@ -17,11 +17,27 @@ La especificación de este Web Service se encuentra disponible en http://www.afi
 
 > Nota: Aquí hablaremos de comprobante indistintamente si es una factura, nota de crédito, etc 
 
-### Métodos disponibles
+## Indice
+**Métodos disponibles**
 1. [Obtener número del último comprobante creado *(FECompUltimoAutorizado)*](#obtener-número-del-último-comprobante-creado)
 2. [Crear y asignar CAE a un comprobante *(FECAESolicitar)*](#crear-y-asignar-cae-a-un-comprobante)
 3. [Crear y asignar CAE a siguiente comprobante *(FECompUltimoAutorizado + FECAESolicitar)*](#crear-y-asignar-cae-a-siguiente-comprobante)
 4. [Obtener información de un comprobante *(FECompConsultar)*](#obtener-información-de-un-comprobante)
+
+**Métodos para obtener los tipos de datos disponibles**
+1. [Obtener tipos de comprobantes disponibles *(FEParamGetTiposCbte)*](#obtener-tipos-de-comprobantes-disponibles)
+2. [Obtener tipos de conceptos disponibles *(FEParamGetTiposConcepto)*](#obtener-tipos-de-conceptos-disponibles)
+3. [Obtener tipos de documentos disponibles *(FEParamGetTiposDoc)*](#obtener-tipos-de-documentos-disponibles)
+4. [Obtener tipos de alícuotas disponibles *(FEParamGetTiposIva)*](#obtener-tipos-de-al%C3%ADcuotas-disponibles)
+5. [Obtener tipos de monedas disponibles  *(FEParamGetTiposMonedas)*](#obtener-tipos-de-monedas-disponibles)
+6. [Obtener tipos de opciones disponibles para el comprobante *(FEParamGetTiposOpcional)*](#obtener-tipos-de-opciones-disponibles-para-el-comprobante)
+7. [Obtener tipos de tributos disponibles *(FEParamGetTiposTributos)*](#obtener-tipos-de-tributos-disponibles)
+
+**Otros métodos disponibles**
+1. [Transformar formato de fecha que utiliza AFIP (yyyymmdd) a yyyy-mm-dd](#transformar-formato-de-fecha-que-utiliza-afip-yyyymmdd-a-yyyy-mm-dd)
+2. [Obtener estado del servidor](#obtener-estado-del-servidor)
+
+***
 
 #### Obtener número del último comprobante creado
 Debemos utilizar el método `GetLastVoucher` con los parámetros punto de venta y tipo de comprobante que queremos consultar.
@@ -130,14 +146,6 @@ else{
 
 Para mas información acerca de este método ver el item 4.19 de la [especificación del Web service](http://www.afip.gob.ar/fe/documentos/manual_desarrollador_COMPG_v2_10.pdf)
 
-### Métodos para obtener los tipos de datos disponibles
-1. [Obtener tipos de comprobantes disponibles *(FEParamGetTiposCbte)*](#obtener-tipos-de-comprobantes-disponibles)
-2. [Obtener tipos de conceptos disponibles *(FEParamGetTiposConcepto)*](#obtener-tipos-de-conceptos-disponibles)
-3. [Obtener tipos de documentos disponibles *(FEParamGetTiposDoc)*](#obtener-tipos-de-documentos-disponibles)
-4. [Obtener tipos de alícuotas disponibles *(FEParamGetTiposIva)*](#obtener-tipos-de-al%C3%ADcuotas-disponibles)
-5. [Obtener tipos de monedas disponibles  *(FEParamGetTiposMonedas)*](#obtener-tipos-de-monedas-disponibles)
-6. [Obtener tipos de opciones disponibles para el comprobante *(FEParamGetTiposOpcional)*](#obtener-tipos-de-opciones-disponibles-para-el-comprobante)
-7. [Obtener tipos de tributos disponibles *(FEParamGetTiposTributos)*](#obtener-tipos-de-tributos-disponibles)
 
 #### Obtener tipos de comprobantes disponibles
 
@@ -182,10 +190,6 @@ $tax_types = $afip->ElectronicBilling->GetTaxTypes();
 ````
 
 Para mas información acerca de este método ver el item 4.10 de la [especificación del Web service](http://www.afip.gob.ar/fe/documentos/manual_desarrollador_COMPG_v2_10.pdf)
-
-### Otros métodos disponibles
-1. [Transformar formato de fecha que utiliza AFIP (yyyymmdd) a yyyy-mm-dd](#transformar-formato-de-fecha-que-utiliza-afip-yyyymmdd-a-yyyy-mm-dd)
-2. [Obtener estado del servidor](#obtener-estado-del-servidor)
 
 #### Transformar formato de fecha que utiliza AFIP (yyyymmdd) a yyyy-mm-dd
 Para esto utilizaremos el método `FormatDate` pasándole la fecha como parámetro
