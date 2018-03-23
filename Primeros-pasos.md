@@ -13,7 +13,11 @@ Lo primero es incluir el SDK en tu aplicación
 include 'Afip.php';
 ````
 
-Luego creamos una instancia de la clase Afip pasandole un Array como parámetro. Opciones disponibles: 
+Luego creamos una instancia de la clase Afip pasandole un Array como parámetro.
+````php
+$afip = new Afip(array('CUIT' => 20111111112));
+````
+Opciones disponibles: 
 
 | Parametro     | Descripcion   |
 | ------------- | ------------- | 
@@ -23,7 +27,5 @@ Luego creamos una instancia de la clase Afip pasandole un Array como parámetro.
 | key           | `(string)` `(default 'key')` (Opcional) ruta donde se encuentra el certificado, desde Afip_res/ |
 | passphrase    | `(string)` `(default 'xxxxx')` (Opcional) Frase de contraseña para usar en el Web Service de Autenticación |
 
-````php
-$afip = new Afip(array('CUIT' => 20111111112));
-````
+
 Una vez realizado esto podemos comenzar a usar el SDK con los Web Services disponibles
