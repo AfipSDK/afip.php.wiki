@@ -1,0 +1,29 @@
+# Instalación
+1. Clonarlo con `git clone` o descargar el repositorio desde [aqui](https://github.com/ivanalemunioz/afip-php/archive/master.zip "Descargar repositorio").
+2. Copiar el contenido de la carpeta *res* a tu aplicación.
+3. Remplazar *Afip_res/cert* por tu certificado provisto por AFIP y *Afip_res/key* por la clave generada. 
+4. Procuren que la carpeta *Afip_res* no sea accesible desde internet ya que allí se guardara toda la informacion para acceder a los web services, **ademas esta carpeta deberá tener permisos de escritura**.
+
+Ir a http://www.afip.gob.ar/ws/paso4.asp para obtener mas información de como generar la clave y certificado
+
+# Como usarlo
+
+Lo primero es incluir el SDK en tu aplicación
+````php
+include 'Afip.php';
+````
+
+Luego creamos una instancia de la clase Afip pasandole un Array como parámetro. Opciones disponibles: 
+
+| Parametro     | Descripcion   |
+| ------------- | ------------- | 
+| CUIT          | `(int)` El CUIT a usar en los Web Services |
+| production    | `(bool)` `(default FALSE)` (Opcional) TRUE para usar los Web Services en modo producción |
+| cert          | `(string)` `(default 'cert')` (Opcional) ruta donde se encuentra el certificado, desde Afip_res/ |
+| key           | `(string)` `(default 'key')` (Opcional) ruta donde se encuentra el certificado, desde Afip_res/ |
+| passphrase    | `(string)` `(default 'xxxxx')` (Opcional) Frase de contraseña para usar en el Web Service de Autenticación |
+
+````php
+$afip = new Afip(array('CUIT' => 20111111112));
+````
+Una vez realizado esto podemos comenzar a usar el SDK con los Web Services disponibles
