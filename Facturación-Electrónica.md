@@ -1,13 +1,3 @@
-### ¡¡Importante!!
-
-Antes de comenzar a utilizar este Web Service recuerda leer el proceso de [Instalación](https://github.com/ivanalemunioz/afip-php/wiki/Instalaci%C3%B3n) y [Como usar el SDK](https://github.com/ivanalemunioz/afip-php/wiki/Como-usarlo) 
-
-En la versión 0.5 se hicieron cambios importantes en el código para facilitar la integración de otros Web Services, por esto los que estuvieran utilizando la versión 0.1 para la Facturación Electrónica deberán hacer algunos pequeños cambios al migrar a la versión 0.5 
-
-[Migrar de v0.1 a v0.5](https://github.com/ivanalemunioz/afip-php/wiki/Migrar-de-v0.1-a-v0.5)
-
-
-***
 ## Acceso a los métodos de Facturación Electrónica
 
 Los métodos de este Web Service se encuentran disponibles en `$afip->ElectronicBilling`
@@ -15,23 +5,23 @@ Los métodos de este Web Service se encuentran disponibles en `$afip->Electronic
 
 La especificación de este Web Service se encuentra disponible en http://www.afip.gob.ar/fe/documentos/manual_desarrollador_COMPG_v2_10.pdf
 
-> Nota: Aquí hablaremos de comprobante indistintamente si es una factura, nota de crédito, etc 
+_Nota: Aquí hablaremos de comprobante indistintamente si es una factura, nota de crédito, etc_
 
 ## Indice
 **Métodos disponibles**
-1. [Obtener número del último comprobante creado *(FECompUltimoAutorizado)*](#obtener-número-del-último-comprobante-creado)
-2. [Crear y asignar CAE a un comprobante *(FECAESolicitar)*](#crear-y-asignar-cae-a-un-comprobante)
-3. [Crear y asignar CAE a siguiente comprobante *(FECompUltimoAutorizado + FECAESolicitar)*](#crear-y-asignar-cae-a-siguiente-comprobante)
-4. [Obtener información de un comprobante *(FECompConsultar)*](#obtener-información-de-un-comprobante)
+1. [Obtener número del último comprobante creado](#obtener-número-del-último-comprobante-creado)
+2. [Crear y asignar CAE a un comprobante](#crear-y-asignar-cae-a-un-comprobante)
+3. [Crear y asignar CAE a siguiente comprobante](#crear-y-asignar-cae-a-siguiente-comprobante)
+4. [Obtener información de un comprobante](#obtener-información-de-un-comprobante)
 
 **Métodos para obtener los tipos de datos disponibles**
-1. [Obtener tipos de comprobantes disponibles *(FEParamGetTiposCbte)*](#obtener-tipos-de-comprobantes-disponibles)
-2. [Obtener tipos de conceptos disponibles *(FEParamGetTiposConcepto)*](#obtener-tipos-de-conceptos-disponibles)
-3. [Obtener tipos de documentos disponibles *(FEParamGetTiposDoc)*](#obtener-tipos-de-documentos-disponibles)
-4. [Obtener tipos de alícuotas disponibles *(FEParamGetTiposIva)*](#obtener-tipos-de-al%C3%ADcuotas-disponibles)
-5. [Obtener tipos de monedas disponibles  *(FEParamGetTiposMonedas)*](#obtener-tipos-de-monedas-disponibles)
-6. [Obtener tipos de opciones disponibles para el comprobante *(FEParamGetTiposOpcional)*](#obtener-tipos-de-opciones-disponibles-para-el-comprobante)
-7. [Obtener tipos de tributos disponibles *(FEParamGetTiposTributos)*](#obtener-tipos-de-tributos-disponibles)
+1. [Obtener tipos de comprobantes disponibles](#obtener-tipos-de-comprobantes-disponibles)
+2. [Obtener tipos de conceptos disponibles](#obtener-tipos-de-conceptos-disponibles)
+3. [Obtener tipos de documentos disponibles](#obtener-tipos-de-documentos-disponibles)
+4. [Obtener tipos de alícuotas disponibles](#obtener-tipos-de-al%C3%ADcuotas-disponibles)
+5. [Obtener tipos de monedas disponibles](#obtener-tipos-de-monedas-disponibles)
+6. [Obtener tipos de opciones disponibles para el comprobante](#obtener-tipos-de-opciones-disponibles-para-el-comprobante)
+7. [Obtener tipos de tributos disponibles](#obtener-tipos-de-tributos-disponibles)
 
 **Otros métodos disponibles**
 1. [Transformar formato de fecha que utiliza AFIP (yyyymmdd) a yyyy-mm-dd](#transformar-formato-de-fecha-que-utiliza-afip-yyyymmdd-a-yyyy-mm-dd)
