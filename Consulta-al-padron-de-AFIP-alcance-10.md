@@ -1,9 +1,3 @@
-### ¡¡Importante!!
-
-Antes de comenzar a utilizar este Web Service recuerda leer el proceso de [Instalación](https://github.com/ivanalemunioz/afip-php/wiki/Instalaci%C3%B3n) y [Como usar el SDK](https://github.com/ivanalemunioz/afip-php/wiki/Como-usarlo) 
-
-
-***
 ## Acceso a los métodos de Consulta al padrón de AFIP alcance 10
 
 Los métodos de este Web Service se encuentran disponibles en `$afip->RegisterScopeTen`
