@@ -1,11 +1,11 @@
 # Instalación
-## Composer
+## Via Composer
 
 ```
 composer require ivanalemunioz/afip.php
 ```
 
-## Manual
+## Via Manual
 1. Clonarlo con `git clone` o descargar el repositorio desde [aqui](https://github.com/ivanalemunioz/afip-php/archive/master.zip "Descargar repositorio").
 2. Copiar el contenido de la carpeta *res* a tu aplicación.
 
