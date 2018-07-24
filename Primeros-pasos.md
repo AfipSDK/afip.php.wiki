@@ -32,8 +32,8 @@ Opciones disponibles:
 | ------------- | ------------- | 
 | CUIT          | `(int)` El CUIT a usar en los Web Services |
 | production    | `(bool)` `(default FALSE)` (Opcional) TRUE para usar los Web Services en modo producción |
-| cert          | `(string)` `(default 'cert')` (Opcional) ruta donde se encuentra el certificado, desde Afip_res/ |
-| key           | `(string)` `(default 'key')` (Opcional) ruta donde se encuentra el certificado, desde Afip_res/ |
+| cert          | `(string)` `(default 'cert')` (Opcional) ruta donde se encuentra el certificado, relativa a Afip_res/ |
+| key           | `(string)` `(default 'key')` (Opcional) ruta donde se encuentra el certificado, relativa a Afip_res/ |
 | passphrase    | `(string)` `(default 'xxxxx')` (Opcional) Frase de contraseña para usar en el Web Service de Autenticación |
 
 
