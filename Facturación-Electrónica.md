@@ -1,3 +1,5 @@
+Aqui podas aprender cómo usar el web service de factura electrónica facilmente _copiando y pegando los ejemplos_
+
 ## Acceso a los métodos de Facturación Electrónica
 
 Los métodos de este Web Service se encuentran disponibles en `$afip->ElectronicBilling`
