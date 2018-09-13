@@ -32,9 +32,11 @@ Opciones disponibles:
 | ------------- | ------------- | 
 | CUIT          | `(int)` El CUIT a usar en los Web Services |
 | production    | `(bool)` `(default FALSE)` (Opcional) TRUE para usar los Web Services en modo producción |
-| cert          | `(string)` `(default 'cert')` (Opcional) ruta donde se encuentra el certificado, relativa a Afip_res/ |
-| key           | `(string)` `(default 'key')` (Opcional) ruta donde se encuentra el certificado, relativa a Afip_res/ |
-| passphrase    | `(string)` `(default 'xxxxx')` (Opcional) Frase de contraseña para usar en el Web Service de Autenticación |
+| cert          | `(string)` `(default 'cert')` (Opcional) ruta donde se encuentra el certificado, relativa a res_folder|
+| key           | `(string)` `(default 'key')` (Opcional) ruta donde se encuentra el certificado, relativa a res_folder|
+| passphrase    | `(string)` `(default 'xxxxx')` (Opcional) Frase de contraseña para usar en el Web Service de Autenticación|
+| res_folder    | `(string)` `(default 'Afip_res')` (Opcional) Ruta de la carpeta donde se encuentran el cert y key|
+| ta_folder     | `(string)` `(default 'Afip_res')` (Opcional) Ruta de la carpeta donde se guardaran los Token|
 
 
 Una vez realizado esto podemos comenzar a usar el SDK con los Web Services disponibles
