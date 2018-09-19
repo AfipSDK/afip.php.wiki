@@ -2,7 +2,7 @@
 ## Via Composer
 
 ```
-composer require ivanalemunioz/afip.php
+composer require afipsdk/afip.php
 ```
 
 ## Via Manual
