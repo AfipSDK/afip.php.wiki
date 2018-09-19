@@ -1,3 +1,3 @@
 ## Soporte y contacto 
 
-Ivan Muñoz ivanalemunioz@gmail.com
+Contacto afipsdk@gmail.com
