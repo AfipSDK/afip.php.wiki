@@ -74,7 +74,7 @@ $res = $afip->ElectronicBilling->CreateVoucher($data);
 $res['CAE']; //CAE asignado el comprobante
 $res['CAEFchVto']; //Fecha de vencimiento del CAE (yyyy-mm-dd)
 ````
-Este método acepta mas parámetros, pueden ver todos los parámetros disponibles [Aqui](https://github.com/ivanalemunioz/Afip.php/blob/master/examples/CreateVoucher.php) 
+Este método acepta mas parámetros, pueden ver todos los parámetros disponibles [Aqui](https://github.com/AfipSDK/afip.php/blob/master/examples/CreateVoucher.php) 
 
 
 Para mas información acerca de este método ver el item 4.1 de la [especificación del Web service](http://www.afip.gob.ar/fe/documentos/manual_desarrollador_COMPG_v2_10.pdf)
