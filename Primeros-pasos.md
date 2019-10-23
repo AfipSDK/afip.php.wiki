@@ -19,7 +19,7 @@ Ir a http://www.afip.gob.ar/ws/documentacion/certificados.asp para obtener mas i
 
 Si lo instalaste manualmente lo primero es incluir el SDK en tu aplicación
 ````php
-include 'Afip.php';
+include 'ruta/a/la/libreria/src/Afip.php';
 ````
 
 Luego creamos una instancia de la clase Afip pasandole un Array como parámetro.
