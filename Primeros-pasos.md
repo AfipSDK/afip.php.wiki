@@ -1,4 +1,13 @@
 # Instalación
+
+- [Integración en CodeIgniter](https://github.com/AfipSDK/afip.php/wiki/Integraci%C3%B3n-en-CodeIgniter)
+- [Integración en Laravel](https://github.com/AfipSDK/afip.php/wiki/Integraci%C3%B3n-en-Laravel)
+- [Integración en CakePHP](https://github.com/AfipSDK/afip.php/wiki/Integraci%C3%B3n-en-CakePHP)
+- [Integración en Symfony](https://github.com/AfipSDK/afip.php/wiki/Integraci%C3%B3n-en-Symfony)
+- [Integración en Yii](https://github.com/AfipSDK/afip.php/wiki/Integraci%C3%B3n-en-Yii)
+- [Integración en Magento](https://github.com/AfipSDK/afip.php/wiki/Integraci%C3%B3n-en-Magento)
+- [Integración en WordPress](https://github.com/AfipSDK/afip.php/wiki/Integraci%C3%B3n-en-WordPress)
+
 ## Via Composer
 
 ```
