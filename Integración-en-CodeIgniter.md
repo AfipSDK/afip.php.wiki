@@ -9,6 +9,8 @@
 4. Crear un archivo vacío con el nombre ``Afip.php`` y guardarlo en ``ruta/a/tu/proyecto/application/libraries``. Copia y pega el siguiente contenido en el archivo creado:
 
 ```` PHP
+<?php
+
 defined('BASEPATH') OR exit('No direct script access allowed');
 
 include APPPATH .'third_party/afip_sdk/Afip.php';
@@ -17,6 +19,8 @@ include APPPATH .'third_party/afip_sdk/Afip.php';
 5. Usar el siguiente código en el controlador:
 
 ```` PHP
+<?php
+
 defined('BASEPATH') OR exit('No direct script access allowed');
 
 class Welcome extends CI_Controller {
