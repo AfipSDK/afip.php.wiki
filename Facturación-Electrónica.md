@@ -79,7 +79,7 @@ Este método acepta mas parámetros, pueden ver todos los parámetros disponible
 
 Para mas información acerca de este método ver el item 4.1 de la [especificación del Web service](http://www.afip.gob.ar/fe/documentos/manual_desarrollador_COMPG_v2_10.pdf)
 
-> ¿Necesitas crear los PDF de tus facturas con solo unas líneas de código y obtener un enlace para descargarla o enviar a tus clientes para que ellos la descarguen? Hazlo con [Bill Cloud](https://mailchi.mp/8db44788615d/bill-cloud)
+> ¿Necesitas crear los PDF de tus facturas con solo unas líneas de código y obtener un enlace para descargarla o enviar a tus clientes para que ellos la descarguen? Hazlo con [Bill Cloud](https://afipsdk.github.io/bill-cloud.html)
 
 
 #### Crear y asignar CAE a siguiente comprobante 
