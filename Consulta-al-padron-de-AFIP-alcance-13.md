@@ -7,8 +7,8 @@ La especificación de este Web Service se encuentra disponible en http://www.afi
 
 ### Métodos disponibles
 1. [Obtener datos del contribuyente *(getPersona)*](#obtener-datos-del-contribuyente)
-2. [Obtener estado del servidor](#obtener-estado-del-servidor)
-3. [Obtener CUIT a partir de un DNI](#obtener-cuit-a-partir-de-un-dni)
+2. [Obtener CUIT a partir de un DNI](#obtener-cuit-a-partir-de-un-dni)
+3. [Obtener estado del servidor](#obtener-estado-del-servidor)
 
 #### Obtener datos del contribuyente
 Debemos utilizar el metodo `GetTaxpayerDetails` pasando como parámetro el documento identificador del contribuyente, por ej. el CUIT. Nos devolvera un objeto con los detalles o `null` en caso de no existir en el padrón
