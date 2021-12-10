@@ -38,6 +38,7 @@ Opciones disponibles:
 | passphrase    | `string` | `default 'xxxxx'` (Opcional) Frase de contraseña para usar en el Web Service de Autenticación|
 | res_folder    | `string` | `default 'Afip_res'` (Opcional) Ruta de la carpeta donde se encuentran el cert y key|
 | ta_folder     | `string` | `default 'Afip_res'` (Opcional) Ruta de la carpeta donde se guardaran los Token|
+| exceptions    | `string` | `default FALSE` (Opcional) TRUE para lanzar excepciones SOAP|
 
 
 Una vez realizado esto podemos comenzar a usar el SDK con los Web Services disponibles
