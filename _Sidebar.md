@@ -10,6 +10,7 @@
 - [Consulta al padron de AFIP alcance 5](https://github.com/AfipSDK/afip.php/wiki/Consulta-al-padron-de-AFIP-alcance-5)
 - [Consulta al padron de AFIP alcance 10](https://github.com/AfipSDK/afip.php/wiki/Consulta-al-padron-de-AFIP-alcance-10)
 - [Consulta al padron de AFIP alcance 13](https://github.com/AfipSDK/afip.php/wiki/Consulta-al-padron-de-AFIP-alcance-13)
+- [🎉 Otro web service](https://github.com/AfipSDK/afip.php/wiki/%F0%9F%8E%89-Otro-web-service)
 
 **Migración**
 - [Migrar de v0.1 a v0.5](https://github.com/AfipSDK/afip.php/wiki/Migrar-de-v0.1-a-v0.5)
